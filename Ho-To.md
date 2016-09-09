@@ -1,0 +1,1 @@
+* [select atoms by grid map values](https://github.com/ET-Research/SystemPreparation/wiki/How-To:-select-atoms-by-grid-map-values-in-VMD)
